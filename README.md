@@ -6,6 +6,12 @@
 
 A lightweight, browser-based utility for decrypting supported TunerPro XDF definition files and recovering access to authorized files. All file processing takes place locally in your browser. No backend, uploads, installation, or external runtime dependencies are required.
 
+## Use online
+
+[![Launch Web Decryptor](https://img.shields.io/badge/Launch-Web%20Decryptor-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://networkdir.github.io/XDFDecrypt/)
+
+**[Open the web decryptor](https://networkdir.github.io/XDFDecrypt/)** — No download or installation required. Select your XDF file and process it directly in your browser.
+
 ## Features
 
 - Drag-and-drop file selection and local XDF export
@@ -76,7 +82,7 @@ const { decryptXdf, isEncrypted } = require('./xdf.js');
 ## Project structure
 
 ```text
-TunerPro-XDF-Decryptor/
+XDFDecrypt/
 ├── index.html   # HTML and CSS interface
 ├── xdf.js       # Reusable decryption library
 ├── app.js       # Browser interface and local file handling
